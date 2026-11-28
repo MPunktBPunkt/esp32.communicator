@@ -2,9 +2,11 @@
 
 ![Version](https://img.shields.io/badge/version-1.9.0-blue)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
-[![Donate](https://img.shields.io/badge/Donate-PayPal-00457C.svg?logo=paypal)](https://www.paypal.com/donate/?business=martin%40bchmnn.de&currency_code=EUR)
 
 > **ESP32 Messenger** — Nachrichten zwischen ESP32-Boards per ESP-NOW, parallel zu WiFi und [iobroker.esp-hub](https://github.com/MPunktBPunkt/iobroker.esp-hub).
+
+
+`MPunktBPunkt ESP32 · HUB NODE`
 
 ---
 
@@ -105,8 +107,24 @@ esp-hub.0.devices.<MAC>.ios/
 
 ---
 
-## Lizenz
+
+## Technical Evidence
+
+Investigation, validation and evidence:
+[MPunktBPunkt/technology-audit — esp32-communicator](https://github.com/MPunktBPunkt/technology-audit/tree/main/projects/esp32-communicator).
+
+The audit holds facts, lab evidence, limits, procedures and open questions.
+
+## Releases
+
+Version history: [GitHub Releases](https://github.com/MPunktBPunkt/esp32.communicator/releases).
+
+Current version: **1.9.0**
+
+## License & Support
 
 GNU General Public License v3.0 © MPunktBPunkt — siehe [LICENSE](LICENSE)
+
+If this project is useful, you can support development:
 
 [![Donate](https://img.shields.io/badge/Donate-PayPal-00457C.svg?logo=paypal)](https://www.paypal.com/donate/?business=martin%40bchmnn.de&currency_code=EUR)
